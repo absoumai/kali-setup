@@ -1,0 +1,17 @@
+# One package per line. Edit this list to match what you actually want.
+# These are all available via apt on Kali.
+
+git
+curl
+wget
+zsh
+tmux
+vim
+tree
+jq
+neofetch
+net-tools
+nmap
+seclists
+gobuster
+nikto
